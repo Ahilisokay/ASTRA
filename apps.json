@@ -12,11 +12,11 @@
       "tagline": "Personal app store & updater",
       "repo": "Ahilisokay/ASTRA"
     },
-    {
-      "packageName": "com.relaychat.app",
-      "name": "Relay",
-      "tagline": "End-to-end encrypted private messaging",
-      "repo": "Ahilisokay/relay-chat"
-    }
+   {
+  "packageName": "com.relaychat.app",
+  "name": "Relay",
+  "tagline": "End-to-end encrypted private messaging",
+  "repo": "Ahilisokay/Relay"
+}
   ]
 }
