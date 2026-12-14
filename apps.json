@@ -4,17 +4,13 @@
       "packageName": "com.daily.punch",
       "name": "DAILY PUNCH",
       "tagline": "Zero-bloat daily habit tracker",
-      "versionCode": 1,
-      "versionName": "1.0",
-      "apkUrl": "https://github.com/Ahilisokay/Daily-Punch/releases/download/v1.0.0/DailyPunch-v1.0.0.apk"
+      "repo": "Ahilisokay/Daily-Punch"
     },
     {
       "packageName": "com.ahil.apphub",
       "name": "ASTRA",
       "tagline": "Personal app store & updater",
-      "versionCode": 1,
-      "versionName": "1.0",
-      "apkUrl": "https://github.com/Ahilisokay/ASTRA/releases/download/v1.0.0/Astra.apk"
+      "repo": "Ahilisokay/ASTRA"
     }
   ]
 }
