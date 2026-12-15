@@ -63,7 +63,7 @@ QUERY_ALL_PACKAGES – to locally query (using PackageManager) which apps from t
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/8698ec27-a4d3-488e-8489-fab60bd0ccb6" width="250" alt="Astra Catalog Home" />
-<img width="250" height="2564" alt="8f47a1ca-42c5-4aac-83f0-b267aebbc4fd" src="https://github.com/user-attachments/assets/9e01254d-af27-41aa-b9e3-82a21dd8bf39" />
+  <img src="https://github.com/user-attachments/assets/9e01254d-af27-41aa-b9e3-82a21dd8bf39" width="250" alt="Astra Updates View" />
   <img src="https://github.com/user-attachments/assets/7747fa96-a17f-464c-9365-d00d570b929d" width="250" alt="Astra App Details" />
 </p>
 
